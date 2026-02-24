@@ -5,9 +5,9 @@
 
 - 🔭 I’m currently working on **my Internship**
 
-- 👯 I’m looking to collaborate on **Fleet Management**
+- 👯 I’m looking to collaborate on **Fleet Management System**
 
-- 📫 How to reach me **abuevaj15@gmail.com**
+- 📫 How to reach me **abuevaj15@gmail.com** 
 
 - ⚡ Fun fact **I'm Idiot**
 
